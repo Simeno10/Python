@@ -15,3 +15,4 @@ def password_checker(password):
     has_digit = any(char.isdigit() for char in password)
 
     return has_lower and has_upper and has_digit
+
