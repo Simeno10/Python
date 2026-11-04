@@ -142,3 +142,15 @@ class Solution7:
             prev = head
             head = next_node
         return prev
+
+class Solution8:
+    def majorityElement(self, nums: list[int]) -> int:
+        x = {}
+        for i in nums:
+            if i not in x:
+                x[i] = 1
+            else:
+                 x[i] += 1
+        for j in x:
+            if x[j] > len(nums)/2:
+                return j
