@@ -154,3 +154,8 @@ class Solution8:
         for j in x:
             if x[j] > len(nums)/2:
                 return j
+
+class Solution9:
+    def addBinary(self, a: str, b: str) -> str:
+        c = bin(int(a,2)+int(b,2))
+        return c[2::]
